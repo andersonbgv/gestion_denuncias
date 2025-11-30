@@ -1,0 +1,26 @@
+name: gestion_denuncias
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Ajustado a un rango estándar para evitar errores
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # --- AQUÍ DEBEN IR LAS LIBRERÍAS DE LA APP ---
+  cupertino_icons: ^1.0.8
+  firebase_core: ^2.24.2   # MOVIDO AQUÍ
+  cloud_firestore: ^4.14.0 # MOVIDO AQUÍ
+  intl: ^0.19.0            # AGREGADO (Necesario para las fechas)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
